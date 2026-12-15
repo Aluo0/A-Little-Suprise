@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="id" class="is-loading is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hai, Sayang — sebuah surat kecil</title>
+  <meta name="description" content="Sebuah surat kecil untuk kamu yang mungkin masih membuka pintu sedikit. Buka pelan-pelan, ya.">
+  <meta name="theme-color" content="#fff5e1">
+  <link rel="icon" href="assets/heart.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke isi</a>
+
+  <!-- ============ 1. LOADING SCREEN ============ -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__seal" aria-hidden="true">
+        <img src="assets/heart.png" alt="" width="360" height="330">
+      </div>
+      <p class="loader__wordmark" aria-hidden="true">kita, lagi</p>
+
+      <p class="loader__stages" role="status" aria-live="polite">
+        <span class="loader__stage is-active">Loading all of my love...</span>
+        <span class="loader__stage" aria-hidden="true">Mengumpulkan kenangan...</span>
+        <span class="loader__stage" aria-hidden="true">Menyiapkan kata hati...</span>
+        <span class="loader__stage" aria-hidden="true">Hampir selesai...</span>
+      </p>
+
+      <div class="loader__track" aria-hidden="true">
+        <div class="loader__bar" id="loader-bar"></div>
+      </div>
+      <p class="loader__percent" aria-hidden="true"><span id="loader-percent">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- ============ 1B. UNLOCK GATE ============ -->
+  <section class="unlock-screen" id="unlock-screen" aria-labelledby="unlock-title" hidden>
+    <div class="unlock-screen__content">
+      <p class="unlock-screen__eyebrow">a little something for you</p>
+      <h1 class="unlock-screen__title" id="unlock-title">It's just for you.</h1>
+      <p class="unlock-screen__copy">Ada sesuatu yang pengin aku tunjukin. Ketuk gemboknya, ya.</p>
+
+      <button class="unlock-lock" id="unlock-button" type="button" aria-label="Buka gembok dan masuk ke website">
+        <span class="unlock-lock__spark unlock-lock__spark--one" aria-hidden="true">✦</span>
+        <span class="unlock-lock__spark unlock-lock__spark--two" aria-hidden="true">✧</span>
+        <img class="unlock-lock__art" src="assets/heart-lock.png" alt="Gembok berbentuk hati dengan pita merah muda" width="900" height="900">
+      </button>
+
+      <p class="unlock-screen__hint" id="unlock-hint">TAP THE LOCK TO UNLOCK</p>
+      <p class="unlock-screen__small">take your time ♡</p>
+    </div>
+  </section>
+
+  <main id="main" inert>
+    <!-- ============ 2. HERO / OPENING ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <!-- [GAMBAR_AMPLOP] Ganti src dengan PNG amplop transparan milikmu. -->
+      <div class="float-item float-item--envelope" aria-hidden="true">
+        <img src="assets/envelope.png" alt="" width="360" height="300">
+      </div>
+      <!-- [GAMBAR_HATI] Ganti src dengan PNG hati transparan milikmu. -->
+      <div class="float-item float-item--heart" aria-hidden="true">
+        <img src="assets/heart.png" alt="" width="360" height="330">
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__meta" aria-hidden="true">
+          <span>sebuah surat kecil</span>
+          <span>no. 01</span>
+        </div>
+
+        <p class="hero__eyebrow">untuk kamu, yang mungkin masih membuka pintu sedikit</p>
+
+        <!-- [NAMA_UNTUK] Ganti kata "Sayang" dengan nama panggilan dia. -->
+        <h1 class="hero__title" id="hero-title">Hai, <span class="hero__name">Sayang</span></h1>
+        <p class="hero__sub">Ada sesuatu yang ingin aku sampaikan...</p>
+
+        <button class="seal" id="open-letter" type="button" aria-controls="letter" aria-expanded="false">
+          <span class="seal__glow" aria-hidden="true"></span>
+          <!-- [GAMBAR_HERO_UTAMA] Ganti dengan PNG amplop utama transparan milikmu. -->
+          <img class="seal__art" src="assets/hero-envelope.png" alt="Amplop krem dengan segel lilin berbentuk hati" width="900" height="740">
+          <span class="seal__cta">ketuk untuk membuka<span class="seal__line" aria-hidden="true"></span></span>
+        </button>
+
+        <p class="hero__opened" aria-hidden="true">suratnya sudah terbuka <span>↓</span></p>
+        <p class="hero__note">pelan-pelan aja. nggak ada yang buru-buru di sini.</p>
+      </div>
+
+      <p class="hero__side" aria-hidden="true">dibuat dengan tangan · dibaca dengan hati</p>
+    </section>
+
+    <!-- ============ 3. SURAT ============ -->
+    <section class="letter" id="letter" aria-labelledby="letter-title" hidden>
+      <div class="shell">
+        <div class="letter__layout">
+          <header class="letter__head">
+            <p class="kicker">01 · surat</p>
+            <h2 class="letter__title" id="letter-title" tabindex="-1">Untukmu</h2>
+            <p class="letter__kicker">ditulis ulang, dengan tangan yang masih sedikit gemetar.</p>
+            <p class="letter__date">suatu sore, di tempat yang biasa aku duduk sendiri.</p>
+          </header>
+
+          <article class="letter__paper">
+            <!-- [PESAN_FULL] Ganti seluruh isi .letter__body dengan pesan lengkapmu.
+                 Tetap pakai <p> untuk tiap paragraf supaya jaraknya enak dibaca. -->
+            <div class="letter__meta" aria-hidden="true">
+              <span>dari aku</span>
+              <span>untuk kamu</span>
+            </div>
+
+            <div class="letter__body">
+              <p>Hai, kamu.</p>
+              <p>Aku sebenarnya bingung mau mulai dari mana wkwk. Ada banyak banget yang pengin aku bilang, tapi rasanya susah kalau harus dijadiin kata-kata.</p>
+              <p>Aku cuma mau bilang kalau aku seneng bisa kenal kamu. Seneng sama hal-hal kecil yang kita lakuin, obrolan random kita, candaan nggak jelas, dan banyak hal lainnya yang mungkin kelihatannya biasa aja, tapi buat aku punya arti sendiri.</p>
+              <p>Aku tahu kita nggak selalu sempurna. Kadang ada salah paham, kadang ada hal yang bikin kesel, tapi entah kenapa aku tetap suka semua hal tentang kita.</p>
+              <p>Aku masih pengin punya banyak waktu sama kamu. Masih pengin denger cerita kamu, ketawa bareng kamu, dan ngelakuin hal-hal sederhana yang nantinya bisa jadi kenangan lagi.</p>
+              <p>Aku nggak tahu ke depannya bakal kayak gimana, tapi kalau boleh berharap, aku pengin kita tetap sama-sama. Nggak harus selalu sempurna, yang penting kita mau saling ngerti dan saling usaha.</p>
+              <p>Soalnya jujur aja, aku masih mau kamu. Masih mau kita.</p>
+              <p class="letter__sign">— dari seseorang yang sayang sama kamu ♡</p>
+            </div>
+
+            <img class="letter__seal" src="assets/heart.png" alt="" width="360" height="330" aria-hidden="true">
+          </article>
+        </div>
+
+        <a class="scroll-cue" href="#moments">
+          <span>lanjut ke kenangan kita</span>
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ 4. OUR MOMENTS ============ -->
+    <section class="moments" id="moments" aria-labelledby="moments-title">
+      <div class="shell">
+        <header class="section-head reveal">
+          <p class="kicker">02 · potongan waktu</p>
+          <h2 id="moments-title">Our <em>Moments</em></h2>
+          <p class="section-head__text">Beberapa bingkai yang masih aku simpan. Mungkin kamu juga masih ingat beberapa di antaranya.</p>
+        </header>
+
+        <ul class="moments__grid">
+          <li class="reveal">
+            <figure class="moment">
+              <!-- [FOTO_1] Ganti src dengan foto kalian. Rasionya 4:5 paling pas. -->
+              <div class="moment__photo">
+                <img src="assets/foto-1.jpg" alt="Foto kenangan berdua 1" width="899" height="1599" loading="lazy" decoding="async">
+              </div>
+              <!-- [CAPTION_1] Ganti caption di bawah ini. -->
+              <figcaption><span class="moment__num">01</span><span class="moment__caption">Senyum yang masih aku ingat</span></figcaption>
+            </figure>
+          </li>
+
+          <li class="reveal">
+            <!-- [FOTO_2] -->
+            <figure class="moment">
+              <div class="moment__photo">
+                <img src="assets/foto-2.jpg" alt="Foto kenangan berdua 2" width="900" height="1600" loading="lazy" decoding="async">
+              </div>
+              <!-- [CAPTION_2] -->
+              <figcaption><span class="moment__num">02</span><span class="moment__caption">waktu kita pelulusan</span></figcaption>
+            </figure>
+          </li>
+
+          <li class="reveal">
+            <!-- [FOTO_3] -->
+            <figure class="moment">
+              <div class="moment__photo">
+                <img src="assets/foto-3.jpg" alt="Foto kenangan berdua 3" width="1200" height="1600" loading="lazy" decoding="async">
+              </div>
+              <!-- [CAPTION_3] -->
+              <figcaption><span class="moment__num">03</span><span class="moment__caption">Momen kecil favoritku</span></figcaption>
+            </figure>
+          </li>
+
+          <li class="reveal">
+            <!-- [FOTO_4] -->
+            <figure class="moment">
+              <div class="moment__photo">
+                <img src="assets/foto-4.jpg" alt="Foto kenangan berdua 4" width="1200" height="1600" loading="lazy" decoding="async">
+              </div>
+              <!-- [CAPTION_4] -->
+              <figcaption><span class="moment__num">04</span><span class="moment__caption">Ketawa yang aku kangenin</span></figcaption>
+            </figure>
+          </li>
+
+          <li class="reveal">
+            <!-- [FOTO_5] -->
+            <figure class="moment">
+              <div class="moment__photo">
+                <img src="assets/foto-5.jpg" alt="Foto kenangan berdua 5" width="900" height="1600" loading="lazy" decoding="async">
+              </div>
+              <!-- [CAPTION_5] -->
+              <figcaption><span class="moment__num">05</span><span class="moment__caption">Kita, apa adanya</span></figcaption>
+            </figure>
+          </li>
+
+          <li class="reveal">
+            <!-- [FOTO_6] -->
+            <figure class="moment">
+              <div class="moment__photo">
+                <img src="assets/foto-6.jpg" alt="Foto kenangan berdua 6" width="720" height="1280" loading="lazy" decoding="async">
+              </div>
+              <!-- [CAPTION_6] -->
+              <figcaption><span class="moment__num">06</span><span class="moment__caption">Yang pengin aku ulang</span></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 5. ALASAN ============ -->
+    <section class="reasons" id="alasan" aria-labelledby="reasons-title">
+      <div class="shell">
+        <div class="reasons__layout">
+          <header class="reasons__head reveal">
+            <p class="kicker">03 · jujur saja</p>
+            <h2 id="reasons-title">Kenapa Aku Masih <em>di Sini</em></h2>
+            <p class="reasons__intro">Bukan daftar yang lengkap. Cuma hal-hal yang paling sering aku ingat waktu aku coba untuk nggak memikirkanmu.</p>
+            <p class="reasons__aside" aria-hidden="true">dan sebenarnya, masih banyak lagi.</p>
+          </header>
+
+          <ul class="reasons__grid">
+            <!-- [ALASAN_1] Ganti emoji dan teksnya sesuai alasanmu. -->
+            <li class="reason reveal">
+              <span class="reason__emoji" aria-hidden="true">♡</span>
+              <p>Entah kenapa, hal-hal kecil yang kamu lakuin aja bisa bikin aku seneng. Bahkan obrolan random sama kamu kadang jadi bagian terbaik dari hariku.</p>
+            </li>
+
+            <li class="reason reveal">
+              <span class="reason__emoji" aria-hidden="true">☁</span>
+              <p>Aku suka bisa jadi diri sendiri kalau sama kamu. Nggak perlu pura-pura jadi orang lain atau selalu terlihat baik-baik aja.</p>
+            </li>
+
+            <li class="reason reveal">
+              <span class="reason__emoji" aria-hidden="true">✉</span>
+              <p>Masih banyak hal yang pengin aku ceritain, banyak hal yang pengin aku lakuin bareng kamu, dan banyak momen yang masih pengin aku punya.</p>
+            </li>
+
+            <li class="reason reveal">
+              <span class="reason__emoji" aria-hidden="true">🫶</span>
+              <p>Sesederhana itu. Dari sekian banyak hal yang bisa aku pikirin, aku masih pengin kamu jadi bagian dari hari-hariku.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. CLOSING / THE QUESTION ============ -->
+    <section class="closing" id="pertanyaan" aria-labelledby="closing-title">
+      <div class="closing__inner">
+        <p class="kicker kicker--light">04 · satu pertanyaan</p>
+        <h2 class="closing__title" id="closing-title">Maukah kita <em>mulai lagi dari awal?</em></h2>
+        <p class="closing__lede">Bukan untuk mengulang yang sama. Untuk mencoba versi kita yang lebih dewasa—yang lebih berani jujur, lebih sabar mendengar, dan nggak gampang menyerah.</p>
+
+        <div class="choices" role="group" aria-label="Jawaban untuk pertanyaan">
+          <button class="choice choice--yes" type="button" data-answer="yes">Iya, ayo coba lagi <span aria-hidden="true">💕</span></button>
+          <button class="choice choice--later" type="button" data-answer="later">Aku butuh waktu...</button>
+        </div>
+
+        <div class="answers" aria-live="polite">
+          <p class="answer" data-answer-text="yes" hidden>Makasih ya. Aku janji ga bakal sia-siain ini.</p>
+          <p class="answer" data-answer-text="later" hidden>Aku ngerti. Aku tetap di sini, ga kemana-mana.</p>
+        </div>
+
+        <p class="closing__note">nggak ada jawaban yang salah. aku cuma ingin kamu tahu.</p>
+      </div>
+
+      <footer class="footer">
+        <span>ditulis pelan-pelan, dengan sedikit keberanian</span>
+        <a href="#hero">kembali ke awal <span aria-hidden="true">↑</span></a>
+      </footer>
+    </section>
+  </main>
+
+  <noscript>
+    <style>
+      html.is-loading,
+      html.is-loading body { overflow: auto; }
+      .loader { display: none; }
+      .letter[hidden] { display: block; }
+      .seal, .hero__opened { display: none; }
+    </style>
+  </noscript>
+
+  <!-- BGM: taruh file lagu milikmu di assets/audio/stuck.mp3 -->
+  <audio id="bgm" loop preload="none">
+    <source src="assets/Stuck.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
